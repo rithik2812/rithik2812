@@ -1,282 +1,229 @@
-# 👋 Hey, I'm Rithik Anand
+# Hey, I'm Rithik Anand 👋
 
-### AI/ML Engineer | Data Science | Generative AI | Open Source
+### AI/ML Engineer | Data Science | Generative AI | Problem Solving
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/rithik2812](https://github.com/rithik2812)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-rithik2812-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-rithik2812-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://rithik-anand-nitt.vercel.app/](https://rithik-anand-nitt.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+I'm an undergraduate at **NIT Tiruchirappalli**, pursuing Electrical and Electronics Engineering, alongside a **BS in Data Science and Applications from IIT Madras**.
 
-I'm an Electrical and Electronics Engineering undergraduate at **National Institute of Technology, Tiruchirappalli (NIT Trichy)**, also pursuing a **Bachelor of Science in Data Science and Applications from IIT Madras**.
+I enjoy building intelligent applications, experimenting with machine learning models, developing LLM-powered systems and solving challenging problems.
 
-I enjoy building intelligent systems, developing machine learning solutions, exploring large language models and transforming complex datasets into actionable insights.
+- 🔭 Exploring Generative AI, RAG systems, AI agents and applied machine learning.
+- 🌱 Learning through projects, competitive programming and open-source contributions.
+- 💡 Interested in AI/ML engineering, data science and intelligent software systems.
+- 🤝 Open to collaborating on interesting AI/ML and open-source projects.
 
-My interests lie at the intersection of **Artificial Intelligence, Machine Learning, Generative AI, Data Science and Software Engineering**.
-
-- 🔭 Currently exploring applied AI, LLM applications, RAG systems and AI agents.
-- 🌱 Learning through real-world projects and open-source contributions.
-- 🧠 Interested in machine learning research, intelligent applications and scalable AI systems.
-- 🤝 Looking to collaborate on meaningful AI/ML projects and open-source initiatives.
-- 🎯 Goal: Build impactful technology and contribute to the developer community.
+**Portfolio:** [Visit Website](https://rithik-anand-nitt.vercel.app/)
 
 ---
 
-## 🎓 Education
+## 🛠️ Tech Stack
 
-| Institution             | Program | Specialisation                         |
-| ----------------------- | ------- | -------------------------------------- |
-| **NIT Tiruchirappalli** | B.Tech  | Electrical and Electronics Engineering |
-| **IIT Madras**          | BS      | Data Science and Applications          |
+**Languages**
 
----
+Python · C++ · Java · SQL · JavaScript
 
-## 🛠️ Technical Skills
+**Data Science & Machine Learning**
 
-### Programming Languages
+NumPy · Pandas · Scikit-learn · XGBoost · CatBoost · LightGBM · SHAP · Matplotlib · Statistics
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,html,css](https://skillicons.dev/icons?i=python,cpp,java,js,html,css)" />
-\</p>
+**Deep Learning & NLP**
 
-- Python
-- C++
-- Java
-- SQL
-- JavaScript
-- HTML & CSS
+CNN · BiLSTM · DistilBERT · TF-IDF · Sentence Transformers · NLP
 
-### Machine Learning & Data Science
+**Generative AI & Retrieval**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=sklearn](https://skillicons.dev/icons?i=sklearn)" />
-\</p>
+LLMs · RAG · LangChain · LangGraph · LlamaIndex · Prompt Engineering · ChromaDB · FAISS · BM25 · RRF · CrossEncoder · MCP
 
-- **Libraries:** NumPy, pandas, scikit-learn, Matplotlib
-- **Machine Learning:** Regression, Classification, Clustering, Feature Engineering, Model Evaluation
-- **Algorithms:** Random Forest, XGBoost, CatBoost, LightGBM, K-Means
-- **Model Interpretability:** SHAP
-- **Analytics:** Exploratory Data Analysis, Statistical Analysis, Hypothesis Testing, Data Visualization
-- **Tools:** Power BI, Tableau, Microsoft Excel
+**Backend & Databases**
 
-### Deep Learning, NLP & Generative AI
+Flask · FastAPI · Node.js · React · MySQL · MongoDB · REST APIs
 
-- **Deep Learning:** CNN, BiLSTM
-- **NLP:** Text Classification, TF-IDF, Sentence Transformers, DistilBERT
-- **LLMs:** Large Language Models, Prompt Engineering, LLM Applications
-- **RAG:** Retrieval-Augmented Generation, Semantic Search, Hybrid Retrieval
-- **Frameworks:** LangChain, LangGraph, LlamaIndex
-- **Vector Databases:** FAISS, ChromaDB
-- **Retrieval Techniques:** BM25, Reciprocal Rank Fusion (RRF), Cross-Encoder Reranking
-- **AI Integration:** Model Context Protocol (MCP), FastMCP
+**Tools & Platforms**
 
-### Backend Development & Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flask,fastapi,nodejs,react,mysql,mongodb](https://skillicons.dev/icons?i=flask,fastapi,nodejs,react,mysql,mongodb)" />
-\</p>
-
-- **Backend:** Flask, FastAPI, Node.js, Express.js
-- **Frontend:** React, HTML, CSS, JavaScript
-- **Databases:** MySQL, MongoDB
-- **APIs:** REST APIs, API Integration
-
-### Developer Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-\</p>
-
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-- Google Colab
-- Streamlit
+Git · GitHub · VS Code · Jupyter · Google Colab · Streamlit · Power BI · Tableau
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Zippto Night Owl — Business & Data Analytics
+### 1. Zippto Night Owl — Business Analytics & Experimentation
 
-[**GitHub Repository**](https://github.com/rithik2812/zippto-night-owl-analysis)
+[Repository](https://github.com/rithik2812/zippto) · [Live Dashboard](https://zippto-bqu5xvksje9nejnjpw8u5b.streamlit.app/)
 
-Business analytics project investigating the impact of midnight-to-4 AM grocery delivery and a randomized delivery-fee waiver experiment.
+An end-to-end business analytics project evaluating the profitability of midnight grocery delivery operations and randomized free-delivery incentives.
 
-- Analysed approximately 300K orders across 16 weeks.
-- Investigated late-night delivery adoption and customer behaviour.
-- Evaluated the impact of randomized delivery-fee waivers.
-- Explored business performance, unit economics and operational trade-offs.
-- Developed an interactive Streamlit dashboard.
+- Processed approximately 340K order records.
+- Evaluated night versus day performance across four cities.
+- Analysed contribution margins, delivery costs and operational metrics.
+- Evaluated treatment-control differences in customer ordering behaviour.
+- Developed an interactive Streamlit dashboard and CFO decision report.
 
-**Technologies:** Python, Pandas, NumPy, Data Analysis, Statistics, Streamlit.
+**Stack:** Python, Pandas, NumPy, SQL, PostgreSQL, Streamlit.
 
 ### 2. Nexora — AI-Powered Customer Loyalty & Engagement Assistant
 
-An AI-powered customer engagement assistant designed to retrieve relevant customer insights and generate contextual responses.
+An AI-powered banking customer engagement assistant combining customer segmentation, hybrid RAG and deterministic policy validation.
 
-- Built a retrieval pipeline combining semantic and keyword-based search.
-- Implemented ChromaDB for vector-based retrieval.
-- Used BM25 and Reciprocal Rank Fusion for hybrid retrieval.
-- Integrated Cross-Encoder reranking to improve retrieval relevance.
-- Worked with a synthetic dataset containing 20K banking customers.
+- Worked with a synthetic dataset of approximately 20K customers.
+- Implemented K-Means customer segmentation.
+- Combined dense retrieval and BM25 using Reciprocal Rank Fusion.
+- Integrated CrossEncoder reranking for improved retrieval relevance.
+- Implemented consent and communication-frequency checks.
+- Generated evidence-grounded customer communication drafts.
 
-**Technologies:** Python, LLMs, RAG, ChromaDB, BM25, RRF, Cross-Encoder.
+**Stack:** Python, FastAPI, Scikit-learn, ChromaDB, BM25, RRF, CrossEncoder, LLMs.
 
-### 3. Healthcare Analytics Assistant
+### 3. AI-Powered Meeting Intelligence System
 
-An AI-powered healthcare analytics assistant integrating backend APIs, healthcare data and tool-based interactions.
+[Repository](https://github.com/rithik2812/Meeting-Intelligence-System)
+
+A multi-agent application that converts meeting transcripts into structured summaries and actionable insights.
+
+- Built agent workflows using LangGraph.
+- Extracted action items, responsibilities and deadlines.
+- Generated contextual follow-up emails.
+- Used structured outputs for reliable information extraction.
+
+**Stack:** Python, LangGraph, OpenAI APIs, Pydantic, Streamlit.
+
+### 4. CardioGraph AI — Explainable Cardiovascular Risk Prediction
+
+[Repository](https://github.com/rithik2812/cardio_proj)
+
+An explainable machine learning application for cardiovascular risk prediction.
+
+- Developed an XGBoost-based prediction pipeline.
+- Applied SHAP for model interpretability.
+- Explored individual feature contributions and risk factors.
+
+**Stack:** Python, XGBoost, Scikit-learn, SHAP.
+
+### 5. Speech Emotion Recognition Using CNN and BiLSTM
+
+[Repository](https://github.com/rithik2812/speech)
+
+A deep learning research project focused on classifying emotions from speech signals.
+
+- Extracted acoustic features using MFCC.
+- Developed a hybrid CNN-BiLSTM architecture.
+- Worked with the RAVDESS speech emotion dataset.
+
+**Stack:** Python, CNN, BiLSTM, MFCC, Deep Learning.
+
+### 6. AI Sleep Quality Predictor
+
+[Repository](https://github.com/rithik2812/sleep-predictor)
+
+A machine learning application predicting sleep quality from lifestyle and health-related features.
+
+- Developed a Random Forest regression model.
+- Applied SHAP to explain individual predictions.
+- Generated personalised recommendations.
+- Built an interactive Gradio interface.
+
+**Stack:** Python, Scikit-learn, Random Forest, SHAP, Gradio.
+
+### 7. GenAI Text Simplification Tool
+
+[Repository](https://github.com/rithik2812/genai)
+
+A generative AI application that simplifies complex text while preserving its original meaning.
+
+- Integrated GPT-4o-mini for text simplification.
+- Implemented Flesch Reading Ease and Flesch-Kincaid metrics.
+- Compared readability before and after simplification.
+
+**Stack:** Python, OpenAI API, Streamlit, Textstat.
+
+### 8. Healthcare Analytics Assistant
+
+An AI-powered healthcare assistant integrating backend APIs, healthcare data and tool-based interactions.
 
 - Developed REST APIs using Flask.
-- Used MongoDB for data storage.
-- Integrated FastMCP for exposing tools to AI applications.
+- Integrated MongoDB for data storage.
+- Used FastMCP to expose tools to AI applications.
 - Explored graph-based relationships using NetworkX.
 
-**Technologies:** Python, Flask, MongoDB, FastMCP, NetworkX.
-
-### 4. Meeting Intelligence System
-
-[**GitHub Repository**](https://github.com/rithik2812/Meeting-Intelligence-System)
-
-An AI-powered meeting intelligence application designed to streamline meeting-related workflows.
-
-- Explored LLM-powered meeting analysis.
-- Implemented workflow orchestration using LangGraph.
-- Integrated OpenAI APIs.
-- Developed an interactive Streamlit interface.
-
-**Technologies:** Python, LangGraph, OpenAI API, Streamlit.
-
-### 5. CardioGraph AI — Cardiovascular Risk Prediction
-
-[**GitHub Repository**](https://github.com/rithik2812/cardio_proj)
-
-An interactive machine learning system designed to predict cardiovascular disease risk using patient health information.
-
-- Developed a machine learning prediction workflow.
-- Worked with healthcare-related features.
-- Focused on model-driven risk assessment.
-
-**Technologies:** Python, Machine Learning, Scikit-learn.
-
-### 6. Speech Emotion Recognition Using CNN and BiLSTM
-
-[**GitHub Repository**](https://github.com/rithik2812/speech)
-
-A deep learning research project focused on recognising emotions from speech signals.
-
-- Explored CNN-based feature extraction.
-- Integrated BiLSTM for sequential learning.
-- Investigated speech emotion classification using deep learning.
-
-**Technologies:** Python, CNN, BiLSTM, Deep Learning, NLP.
-
-### 7. HCLTech Hackathon — AI-Powered IT Ticket Assistant
-
-[**GitHub Repository**](https://github.com/rithik2812/HCLTECH_HACKATHON)
-
-A hackathon project focused on developing an AI-powered IT ticket assistance solution.
-
-- Explored LLM-based ticket assistance.
-- Worked on automating support-related workflows.
-- Developed a prototype as part of a hackathon challenge.
-
-**Technologies:** Python, Generative AI, LLMs, Jupyter Notebook.
+**Stack:** Python, Flask, MongoDB, FastMCP, NetworkX.
 
 ---
 
-## 🏆 Achievements & Competitions
+## 🏆 Achievements
 
-| Achievement                                    | Result          |
-| ---------------------------------------------- | --------------- |
-| Kaggle Playground Series — Season 6 Episode 5  | **52 / 3,022**  |
-| Kaggle Playground Series — Season 6 Episode 1  | **53 / 4,317**  |
-| Hack for Humanity 2026                         | **Top 50**      |
-| Martingale Hacks Winter 2025                   | **Rank 9 / 24** |
-| International Mathematics Olympiad (SOF), 2022 | **City Rank 1** |
-
-### Research
-
-**Speech Emotion Recognition Using CNN and BiLSTM**
-
-Research work exploring deep learning architectures for speech emotion recognition, combining convolutional and sequential learning approaches.
+| Competition | Achievement |
+|---|---:|
+| Kaggle Playground Series S6E5 | Rank 52 / 3,022 |
+| Kaggle Playground Series S6E1 | Rank 53 / 4,317 |
+| Hack for Humanity 2026 | Top 50 |
+| Martingale Hacks Winter 2025 | Rank 9 / 24 |
+| International Mathematics Olympiad (SOF), 2022 | City Rank 1 |
 
 ---
 
 ## 💼 Experience
 
-### Data Science Intern — Positive Integers Analytics
+**Data Science Intern — Positive Integers Analytics**
 
-- Worked on data science and analytics-oriented tasks.
+- Worked on industry-oriented data science and analytics tasks.
 - Applied Python and machine learning concepts to practical problems.
-- Gained exposure to industry-oriented data workflows.
 
-### Research Intern — IIM Ahmedabad
+**Research Intern — IIM Ahmedabad**
 
-- Participated in a research internship.
-- Gained exposure to academic research and analytical problem-solving.
+- Participated in research-oriented analytical work.
 
 ---
 
-## 👨‍💻 Leadership & Responsibilities
+## 👨‍💻 Leadership
 
-### Head of DataByte — Machine Learning Club, NIT Trichy
-
-**January 2026 – Present**
+**Head of DataByte — Machine Learning Club, NIT Trichy**
 
 - Leading a community of 30+ members.
-- Supporting machine learning learning initiatives and collaborative technical activities.
-- Encouraging practical learning and experimentation in AI/ML.
+- Coordinating technical learning and collaborative ML activities.
 
-### Treasurer — EEE Association, NIT Trichy
+**Treasurer — EEE Association, NIT Trichy**
 
-**June 2026 – Present**
-
-- Managing organisational budgeting and financial operations.
-- Handling financial planning and expense coordination.
-- Responsible for an association budget of approximately ₹3 lakh.
+- Managing financial operations and organisational budgeting.
+- Handling an association budget of approximately ₹3 lakh.
 
 ---
 
-## 🌱 Open Source & Community
+## 💻 Competitive Programming
 
-I believe contributing to open source is one of the best ways to become a stronger engineer.
+I enjoy strengthening my problem-solving skills through data structures, algorithms and competitive programming.
 
-I'm particularly interested in:
+- [LeetCode Profile](https://leetcode.com/u/Rithik_2812/)
+- [GitHub Profile](https://github.com/rithik2812)
 
-- Python and scientific computing.
+---
+
+## 🌱 Open Source
+
+Interested in contributing to established open-source projects, particularly in:
+
+- Scientific Python and numerical computing.
 - Machine learning and data science libraries.
 - Generative AI and LLM ecosystems.
 - Developer tools and backend infrastructure.
-- Improving documentation, writing tests and fixing real-world bugs.
 
-I'm actively exploring established repositories and looking forward to making meaningful contributions.
-
-**Open-source interests:** NumPy · scikit-learn · Pandas · Hugging Face · LangChain
+Currently exploring contributions to NumPy, scikit-learn, Pandas and Hugging Face.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=rithik2812&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rithik2812\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rithik2812&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=rithik2812\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most Used Languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rithik2812&show_icons=true&theme=transparent&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=rithik2812&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=rithik2812\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rithik2812&layout=compact&theme=transparent&hide_border=true)
 
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, researchers, recruiters and people working on interesting technology.
-
-Whether it's an AI/ML collaboration, an open-source contribution or an interesting technical discussion, feel free to reach out.
-
-\<p align="left">   \<a href="[https://github.com/rithik2812](https://github.com/rithik2812)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://rithik-anand-nitt.vercel.app/](https://rithik-anand-nitt.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=rithik2812&theme=transparent&hide_border=true)
 
 ---
 
-\<p align="center">   \<b>Building intelligent solutions. Learning continuously. Contributing to open source.\</b> \</p>
+## 📫 Connect With Me
 
-\<p align="center">   \<i>Thanks for visiting my profile! ⭐\</i> \</p>
+- [GitHub](https://github.com/rithik2812)
+- [Portfolio](https://rithik-anand-nitt.vercel.app/)
+- [LeetCode](https://leetcode.com/u/Rithik_2812/)
+
+---
+
+*Building intelligent systems, solving problems and learning something new every day.*
