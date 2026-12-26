@@ -122,30 +122,21 @@ A deep learning research project focused on classifying emotions from speech sig
 
 ---
 
-## 🌱 Open Source
+## 🌱 Open Source Contributions
 
-I enjoy exploring open-source ecosystems, working with developer tools and contributing to software projects.
+Contributing to open-source Python projects through bug fixes, input validation, edge-case handling and automated tests.
 
-### NumPy
+### [Website Generator](https://github.com/artart222/website-generator)
+- [PR #21 — Path traversal validation](https://github.com/artart222/website-generator/pull/21)
+  - Added validation for configured source paths to prevent path traversal and absolute-path issues.
+  - Added regression tests for path validation.
 
-[PR #33797 — CPU dispatcher documentation improvements](https://github.com/numpy/numpy/pull/33797) · [Related Issue #33785](https://github.com/numpy/numpy/issues/33785)
-
-Documentation contribution addressing outdated information in NumPy's CPU dispatcher documentation.
-
-**Status:** In review.
-
-### Website Generator
-
-[GitHub Repository](https://github.com/rithik2812/website-generator)
-
-An open-source Markdown-first static site generator project featuring themes, documentation support and optional e-commerce functionality.
-
-### pgremlin-playground
-
-[GitHub Repository](https://github.com/rithik2812/pgremlin-playground)
-
-An open-source playground for experimenting with PGoblin's automated issue-solving workflow, including testing, linting and draft pull-request generation.
-
+### [PGoblin Playground](https://github.com/Pushkal-Gupta/pgremlin-playground)
+- [PR #6 — Fix `common_prefix()` for empty input](https://github.com/Pushkal-Gupta/pgremlin-playground/pull/6) — **Merged**
+  - Fixed an edge case involving empty input.
+- [PR #7 — Support accented characters in `slugify()`](https://github.com/Pushkal-Gupta/pgremlin-playground/pull/7)
+  - Improved Unicode handling and added tests for accented Latin characters.
+ 
 ---
 
 ## 💼 Experience
